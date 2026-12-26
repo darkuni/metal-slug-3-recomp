@@ -16,6 +16,7 @@ set(METALSLUG3_SOURCES
     src/game_menu.cpp
     src/crash_handler.cpp
     src/package_setup.cpp
+    src/usbcam_stubs.cpp
 )
 
 if(WIN32)
