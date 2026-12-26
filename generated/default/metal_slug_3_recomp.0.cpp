@@ -5982,7 +5982,7 @@ DEFINE_REX_FUNC(sub_820D2768) {
 	// lwz r3,4(r11)
 	ctx.r3.u64 = REX_LOAD_U32(ctx.r11.u32 + 4);
 	// b 0x82109670
-	sub_82109670(ctx, base);
+	rexcrt_SwitchToFiber(ctx, base);
 	return;
 loc_820D27A8:
 	// lis r11,-32136
@@ -5990,7 +5990,7 @@ loc_820D27A8:
 	// lwz r3,-28216(r11)
 	ctx.r3.u64 = REX_LOAD_U32(ctx.r11.u32 + -28216);
 	// b 0x82109670
-	sub_82109670(ctx, base);
+	rexcrt_SwitchToFiber(ctx, base);
 	return;
 loc_820D27B4:
 	// lis r11,-32136
@@ -6016,7 +6016,7 @@ loc_820D27B4:
 	// lwz r3,8(r11)
 	ctx.r3.u64 = REX_LOAD_U32(ctx.r11.u32 + 8);
 	// b 0x82109670
-	sub_82109670(ctx, base);
+	rexcrt_SwitchToFiber(ctx, base);
 	return;
 loc_820D27E4:
 	// lis r11,-32136
@@ -6024,7 +6024,7 @@ loc_820D27E4:
 	// lwz r3,-28216(r11)
 	ctx.r3.u64 = REX_LOAD_U32(ctx.r11.u32 + -28216);
 	// b 0x82109670
-	sub_82109670(ctx, base);
+	rexcrt_SwitchToFiber(ctx, base);
 	return;
 }
 
@@ -11599,7 +11599,7 @@ DEFINE_REX_FUNC(sub_820D4C28) {
 	REX_STORE_U32(ctx.r31.u32 + 52, ctx.r11.u32);
 	// bl 0x82109530
 	ctx.lr = 0x820D4C8C;
-	sub_82109530(ctx, base);
+	rexcrt_CreateFiber(ctx, base);
 	// mr r10,r3
 	ctx.r10.u64 = ctx.r3.u64;
 	// lis r11,-32243
@@ -11614,7 +11614,7 @@ DEFINE_REX_FUNC(sub_820D4C28) {
 	REX_STORE_U32(ctx.r31.u32 + 4, ctx.r10.u32);
 	// bl 0x82109530
 	ctx.lr = 0x820D4CA8;
-	sub_82109530(ctx, base);
+	rexcrt_CreateFiber(ctx, base);
 	// mr r11,r3
 	ctx.r11.u64 = ctx.r3.u64;
 	// mr r3,r31

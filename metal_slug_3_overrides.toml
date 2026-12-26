@@ -1,5 +1,17 @@
 # Manual codegen overrides for Metal Slug 3 (XBLA 584108CF)
 
+# XAPI fibers, statically linked into the game. Its SwitchToFiber saves and loads
+# the guest registers itself and "returns" on the other fiber's stack, which a
+# recompiled function cannot do: the caller came back with the other fiber's
+# registers (r30 = 0 in the main loop -> crash at sub_8216C420). The SDK's rexcrt
+# versions back each guest fiber with a host fiber.
+[rexcrt]
+ConvertThreadToFiber = 0x82109450
+ConvertFiberToThread = 0x821094E0
+CreateFiber = 0x82109530
+DeleteFiber = 0x82109610
+SwitchToFiber = 0x82109670
+
 [functions]
 # Branch-only tail thunks the analyzer missed (targets of "b" from other functions)
 0x821884E8 = {}

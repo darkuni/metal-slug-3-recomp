@@ -1176,11 +1176,11 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x82109078, sub_82109078);
   registrar->SetFunction(0x82109390, sub_82109390);
   registrar->SetFunction(0x82109440, sub_82109440);
-  registrar->SetFunction(0x82109450, sub_82109450);
-  registrar->SetFunction(0x821094E0, sub_821094E0);
-  registrar->SetFunction(0x82109530, sub_82109530);
-  registrar->SetFunction(0x82109610, sub_82109610);
-  registrar->SetFunction(0x82109670, sub_82109670);
+  registrar->SetFunction(0x82109450, rexcrt_ConvertThreadToFiber);
+  registrar->SetFunction(0x821094E0, rexcrt_ConvertFiberToThread);
+  registrar->SetFunction(0x82109530, rexcrt_CreateFiber);
+  registrar->SetFunction(0x82109610, rexcrt_DeleteFiber);
+  registrar->SetFunction(0x82109670, rexcrt_SwitchToFiber);
   registrar->SetFunction(0x82109680, sub_82109680);
   registrar->SetFunction(0x821096C8, sub_821096C8);
   registrar->SetFunction(0x821096F0, sub_821096F0);

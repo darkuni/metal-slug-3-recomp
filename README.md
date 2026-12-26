@@ -30,6 +30,10 @@ built in the job (cached after the first run). Run it by hand with `release_tag`
   0x825E7xxx excluded, and so are the 16 C++ try/catch resume points the scan reports inside .pdata
   functions: registering one splits its function and corrupts nonvolatile registers)
 - 15 functions whose address is built in code (`tools/scan_code_addr_funcs.py`)
+- `[rexcrt]` fibers: the game runs on XAPI fibers (ConvertThreadToFiber 0x82109450, ConvertFiberToThread
+  0x821094E0, CreateFiber 0x82109530, DeleteFiber 0x82109610, SwitchToFiber 0x82109670). Its own
+  SwitchToFiber swaps guest registers and stacks by hand, which recompiled code can't follow, so the SDK's
+  rexcrt versions (one host fiber per guest fiber) replace them
 - `setjmp_address` / `longjmp_address` in the manifest (CRT setjmp 0x82444650, longjmp 0x82444330, 7 setjmp
   callers): emitted as host setjmp/longjmp so the host stack unwinds with the guest one
 

@@ -11,3 +11,4 @@ includes = ["metal_slug_3_overrides.toml"]
 # with the guest one (7 setjmp callers in the game).
 setjmp_address = 0x82444650
 longjmp_address = 0x82444330
+
