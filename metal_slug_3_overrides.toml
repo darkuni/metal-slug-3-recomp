@@ -11,6 +11,10 @@
 
 # Functions only reachable through data pointers (vtables/callbacks): no bl caller and no .pdata
 # entry. Found by tools/scan_pointer_funcs.py; import stubs (0x825E7xxx) excluded.
+# Also excluded: 16 C++ try/catch resume points ("mr r8,r8 ; b" marker) that sit inside
+# .pdata functions, e.g. 0x8220D52C, 0x82242428, 0x8210E530, 0x822CACAC. Registering one
+# splits its function, and the split-off half restores nonvolatile registers it never
+# saved (r30 came back 0 in the main loop, sub_8216C420 -> crash reading guest 0).
 0x820D2FA0 = {}
 0x820D2FB8 = {}
 0x820D2FD0 = {}
@@ -22,9 +26,6 @@
 0x820D3060 = {}
 0x820D3078 = {}
 0x820D3090 = {}
-0x8210E530 = {}
-0x8210FC98 = {}
-0x8210FE10 = {}
 0x8210FF00 = {}
 0x8214EDC8 = {}
 0x82150EC8 = {}
@@ -94,11 +95,6 @@
 0x821E9E10 = {}
 0x821E9F68 = {}
 0x821E9FE0 = {}
-0x8220C058 = {}
-0x8220D6A0 = {}
-0x8220DA14 = {}
-0x8220DB54 = {}
-0x8220E234 = {}
 0x82252D88 = {}
 0x822530B8 = {}
 0x822530E0 = {}
@@ -106,12 +102,6 @@
 0x82253130 = {}
 0x82253558 = {}
 0x82253578 = {}
-0x822C8998 = {}
-0x822CACAC = {}
-0x822CACE4 = {}
-0x822CB688 = {}
-0x822CB7E8 = {}
-0x822EB16C = {}
 0x8238B238 = {}
 0x823EB030 = {}
 0x823F01D0 = {}

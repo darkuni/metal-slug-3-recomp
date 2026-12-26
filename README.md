@@ -26,8 +26,9 @@ built in the job (cached after the first run). Run it by hand with `release_tag`
 ## Codegen
 `metal_slug_3_manifest.toml` + `metal_slug_3_overrides.toml` -> `generated/`:
 - 5 branch-only tail thunks the analyzer missed (including the CRT context-save routine at 0x8210C0D0)
-- 119 functions reachable only through data pointers (`tools/scan_pointer_funcs.py`; import stubs at
-  0x825E7xxx and two C++ catch-resume points inside functions, 0x8220D52C and 0x82242428, excluded)
+- 105 functions reachable only through data pointers (`tools/scan_pointer_funcs.py`; import stubs at
+  0x825E7xxx excluded, and so are the 16 C++ try/catch resume points the scan reports inside .pdata
+  functions: registering one splits its function and corrupts nonvolatile registers)
 - 15 functions whose address is built in code (`tools/scan_code_addr_funcs.py`)
 - `setjmp_address` / `longjmp_address` in the manifest (CRT setjmp 0x82444650, longjmp 0x82444330, 7 setjmp
   callers): emitted as host setjmp/longjmp so the host stack unwinds with the guest one

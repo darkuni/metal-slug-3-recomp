@@ -1285,7 +1285,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x8210DEF0, sub_8210DEF0);
   registrar->SetFunction(0x8210E130, sub_8210E130);
   registrar->SetFunction(0x8210E498, sub_8210E498);
-  registrar->SetFunction(0x8210E530, sub_8210E530);
   registrar->SetFunction(0x8210EA30, sub_8210EA30);
   registrar->SetFunction(0x8210EA48, sub_8210EA48);
   registrar->SetFunction(0x8210F2B4, sub_8210F2B4);
@@ -1294,8 +1293,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x8210F59C, sub_8210F59C);
   registrar->SetFunction(0x8210F5C4, sub_8210F5C4);
   registrar->SetFunction(0x8210F618, sub_8210F618);
-  registrar->SetFunction(0x8210FC98, sub_8210FC98);
-  registrar->SetFunction(0x8210FE10, sub_8210FE10);
   registrar->SetFunction(0x8210FE34, sub_8210FE34);
   registrar->SetFunction(0x8210FE54, sub_8210FE54);
   registrar->SetFunction(0x8210FE98, sub_8210FE98);
@@ -7322,7 +7319,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x8220BFC0, sub_8220BFC0);
   registrar->SetFunction(0x8220BFD0, sub_8220BFD0);
   registrar->SetFunction(0x8220C000, sub_8220C000);
-  registrar->SetFunction(0x8220C058, sub_8220C058);
   registrar->SetFunction(0x8220C08C, sub_8220C08C);
   registrar->SetFunction(0x8220C0B0, sub_8220C0B0);
   registrar->SetFunction(0x8220C118, sub_8220C118);
@@ -7359,20 +7355,16 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x8220D5C0, sub_8220D5C0);
   registrar->SetFunction(0x8220D5E8, sub_8220D5E8);
   registrar->SetFunction(0x8220D630, sub_8220D630);
-  registrar->SetFunction(0x8220D6A0, sub_8220D6A0);
   registrar->SetFunction(0x8220D6B8, sub_8220D6B8);
   registrar->SetFunction(0x8220D6E0, sub_8220D6E0);
   registrar->SetFunction(0x8220D7B0, sub_8220D7B0);
-  registrar->SetFunction(0x8220DA14, sub_8220DA14);
   registrar->SetFunction(0x8220DA2C, sub_8220DA2C);
   registrar->SetFunction(0x8220DA40, sub_8220DA40);
-  registrar->SetFunction(0x8220DB54, sub_8220DB54);
   registrar->SetFunction(0x8220DB60, sub_8220DB60);
   registrar->SetFunction(0x8220DB70, sub_8220DB70);
   registrar->SetFunction(0x8220DCB8, sub_8220DCB8);
   registrar->SetFunction(0x8220DE28, sub_8220DE28);
   registrar->SetFunction(0x8220E0E8, sub_8220E0E8);
-  registrar->SetFunction(0x8220E234, sub_8220E234);
   registrar->SetFunction(0x8220E2F0, sub_8220E2F0);
   registrar->SetFunction(0x8220E300, sub_8220E300);
   registrar->SetFunction(0x8220E3A8, sub_8220E3A8);
@@ -8916,7 +8908,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x822C83F0, sub_822C83F0);
   registrar->SetFunction(0x822C8828, sub_822C8828);
   registrar->SetFunction(0x822C88E0, sub_822C88E0);
-  registrar->SetFunction(0x822C8998, sub_822C8998);
   registrar->SetFunction(0x822C89D0, sub_822C89D0);
   registrar->SetFunction(0x822C89E0, sub_822C89E0);
   registrar->SetFunction(0x822C8BA0, sub_822C8BA0);
@@ -8948,8 +8939,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x822CAA48, sub_822CAA48);
   registrar->SetFunction(0x822CAAA0, sub_822CAAA0);
   registrar->SetFunction(0x822CAC58, sub_822CAC58);
-  registrar->SetFunction(0x822CACAC, sub_822CACAC);
-  registrar->SetFunction(0x822CACE4, sub_822CACE4);
   registrar->SetFunction(0x822CAD10, sub_822CAD10);
   registrar->SetFunction(0x822CAD1C, sub_822CAD1C);
   registrar->SetFunction(0x822CAD28, sub_822CAD28);
@@ -8960,10 +8949,8 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x822CB280, sub_822CB280);
   registrar->SetFunction(0x822CB468, sub_822CB468);
   registrar->SetFunction(0x822CB570, sub_822CB570);
-  registrar->SetFunction(0x822CB688, sub_822CB688);
   registrar->SetFunction(0x822CB6B8, sub_822CB6B8);
   registrar->SetFunction(0x822CB6D0, sub_822CB6D0);
-  registrar->SetFunction(0x822CB7E8, sub_822CB7E8);
   registrar->SetFunction(0x822CB818, sub_822CB818);
   registrar->SetFunction(0x822CB828, sub_822CB828);
   registrar->SetFunction(0x822CBA80, sub_822CBA80);
@@ -9332,7 +9319,6 @@ void metal_slug_3_RegisterFunctions(rex::runtime::IModuleRegistrar* registrar) {
   registrar->SetFunction(0x822EAAB8, sub_822EAAB8);
   registrar->SetFunction(0x822EAD80, sub_822EAD80);
   registrar->SetFunction(0x822EB058, sub_822EB058);
-  registrar->SetFunction(0x822EB16C, sub_822EB16C);
   registrar->SetFunction(0x822EB1B0, sub_822EB1B0);
   registrar->SetFunction(0x822EB1C0, sub_822EB1C0);
   registrar->SetFunction(0x822EB1C8, sub_822EB1C8);
